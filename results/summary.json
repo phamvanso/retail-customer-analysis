@@ -1,0 +1,29 @@
+{
+  "rows_raw": 1067371,
+  "rows_clean": 776577,
+  "customers": 5852,
+  "segments": {
+    "k": 4,
+    "silhouette": 0.3652437523957895,
+    "silhouette_k2": 0.43848727343426525
+  },
+  "repurchase": {
+    "train_cut": "2011-06-13",
+    "test_cut": "2011-09-11",
+    "n_train": 4952,
+    "n_test": 5256,
+    "base_rate_train": 0.32067851373182554,
+    "base_rate_test": 0.4355022831050228,
+    "best_by_cv": "Gradient Boosting",
+    "precision_top20": 0.8439581351094196,
+    "importance": {
+      "recency": 0.0736,
+      "avg_gap": 0.0241,
+      "monetary": 0.0221,
+      "frequency": 0.0033,
+      "orders_90d": 0.0013,
+      "tenure": 0.0008,
+      "n_products": 0.0002
+    }
+  }
+}
